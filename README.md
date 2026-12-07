@@ -1,0 +1,4 @@
+- Key Points: Data structure and algorithmic takeaways (e.g., hashing mechanics, graph walks, stateful generators)
+- Lessons Learned: Debugging challenges, bottlenecks encountered, and troubleshooting insights
+- Use of AI: Transparent summary detailing how AI tools were used for planning, code generation, or debugging
+- Other Notes: Key code references to review when preparing for your individual oral examination
